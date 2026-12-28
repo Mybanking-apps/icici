@@ -1,3 +1,4 @@
  Contains string related functions
  Updating in master
- updating in dev
+ updating in devi
+ cherrypick2
